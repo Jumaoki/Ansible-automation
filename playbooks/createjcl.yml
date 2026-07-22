@@ -1,0 +1,16 @@
+---
+- hosts: localhost
+
+  vars:
+   jobid: ABC001
+   user: MF0001
+   program: IEFBR14
+
+  tasks:
+   - name: create jcl
+
+     template:
+       src: ../jcl/sample.j2
+       dest: ../jcl/output.jcl
+   
+   
